@@ -23,10 +23,21 @@ Enter the code for admin.py and models.py
 Execute Django admin and create details for 10 books
 
 ## PROGRAM
+```
+from django.db import models
 
+# Create your models here.
+class Foodorder(models.Model):
+    customer_name = models.CharField()
+    food_item = models.CharField()
+    quantity = models.IntegerField()
+    price = models.IntegerField()
+    is_delivered =models.BooleanField()
+```
 
 
 ## OUTPUT
+<img width="1485" height="557" alt="web exp2" src="https://github.com/user-attachments/assets/75fd0e65-e0b0-49f6-9cb1-26f2b1b5b917" />
 
 
 
